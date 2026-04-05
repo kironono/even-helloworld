@@ -1,0 +1,11 @@
+{
+  "package_id": "com.kironono.even-helloworld",
+  "edition": "202601",
+  "name": "even-helloworld",
+  "version": "0.1.0",
+  "min_app_version": "0.1.0",
+  "tagline": "Short one-line summary for the app",
+  "description": "What my app does",
+  "author": "kironono<kilo.sw@gmail.com>",
+  "entrypoint": "index.html"
+}
